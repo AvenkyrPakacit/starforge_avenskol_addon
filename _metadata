@@ -1,0 +1,11 @@
+{
+  "author" : "Avenkyr Pakacit",
+  "description" : "The official Avenskol addon for The Starforge mod!",
+  "friendlyName" : "Starforge Avenskol Addon",
+  "link" : "",
+  "name" : "starforge_avenskol_addon",
+  "includes" : ["The Starforge v1.0"],
+  "steamContentId" : "",
+  "tags" : "Armor and Clothes|Dungeons|NPCs and Creatures|Weapons",
+  "version" : "1.0"
+}
